@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a problem with one of the mods
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      description: Which mod is this about?
+      options:
+        - Varða Skyroads
+        - NonCombatStamina
+        - KeepQuickbar
+        - ForsakenAnywhere
+    validations:
+      required: true
+  - type: input
+    id: mod_version
+    attributes:
+      label: Mod version
+      description: The version of the mod, from your mod manager or the plugin DLL.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: valheim_version
+    attributes:
+      label: Valheim version
+      description: The Valheim version shown on the game's main menu or in the log.
+      placeholder: "1.0.31"
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest steps that reliably cause the problem.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: LogOutput.log
+      description: Paste the relevant part of BepInEx/LogOutput.log, or attach the full file to the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: mod_list
+    attributes:
+      label: Mod list
+      description: List the other mods you have installed (a manager export or a plain list is fine).
+    validations:
+      required: true

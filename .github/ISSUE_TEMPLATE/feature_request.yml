@@ -1,0 +1,47 @@
+name: Feature request
+description: Suggest an improvement for one of the mods
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      description: Which mod is this about?
+      options:
+        - Varða Skyroads
+        - NonCombatStamina
+        - KeepQuickbar
+        - ForsakenAnywhere
+    validations:
+      required: true
+  - type: input
+    id: mod_version
+    attributes:
+      label: Mod version
+      description: The version of the mod you are using, from your mod manager or the plugin DLL.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: valheim_version
+    attributes:
+      label: Valheim version
+      description: The Valheim version shown on the game's main menu or in the log.
+      placeholder: "1.0.31"
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like?
+      description: Describe the feature or change, and why it would help.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra context
+      description: Examples, screenshots, or how you would use it. Optional.
+    validations:
+      required: false
