@@ -6,10 +6,10 @@ Install the mods from the [Releases](https://github.com/TimeHorizonDev/ValheimMo
 
 ## Mods
 
-- **Varða Skyroads** — A fixed network of guarded, rune-carved cairns in every biome. Defeat a stone's guard, rise up its beam, and fly sky threads to the stones you know. For portal-free worlds.
+- **[Varða Skyroads](https://github.com/TimeHorizonDev/VardaSkyroads)** — A fixed network of guarded, rune-carved cairns in every biome. Defeat a stone's guard, rise up its beam, and fly sky threads to the stones you know. For portal-free worlds.
 - **[NonCombatStamina](https://github.com/TimeHorizonDev/NonCombatStamina)** — Unlimited stamina while out of combat for running, jumping, sneaking, riding and using tools, with per-action toggles.
 - **[KeepQuickbar](https://github.com/TimeHorizonDev/KeepQuickbar)** — Keep your whole quickbar on death when the world keeps equipped items.
-- **ForsakenAnywhere** — Build an Eikthyr offering altar and Forsaken trophy stones anywhere. For random-spawn playthroughs.
+- **[ForsakenAnywhere](https://github.com/TimeHorizonDev/ForsakenAnywhere)** — Build an Eikthyr offering altar and Forsaken trophy stones anywhere. For random-spawn playthroughs.
 
 ## Reporting a bug
 
