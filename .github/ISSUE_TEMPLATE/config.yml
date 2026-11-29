@@ -2,4 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: Questions and discussions
     url: https://github.com/TimeHorizonDev/ValheimMods/discussions
-    about: Ask a question or start a discussion instead of opening an issue.
+    about: Ask a question or start a discussion.

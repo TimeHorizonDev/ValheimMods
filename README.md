@@ -1,6 +1,6 @@
 # TimeHorizon Valheim mods
 
-This is the player-facing home for TimeHorizon's Valheim mods. Use it to report bugs, request features, start discussions, and find releases. This repository does not contain source code.
+This is the player-facing home for TimeHorizon's Valheim mods. Use it to report bugs, request features, start discussions, and find releases.
 
 Install the mods from the [Releases](https://github.com/TimeHorizonDev/ValheimMods/releases) page, or with Gale or r2modman.
 
@@ -21,4 +21,4 @@ Open a [bug report](https://github.com/TimeHorizonDev/ValheimMods/issues/new?tem
 - The relevant part of `BepInEx/LogOutput.log` (or attach the file)
 - Your mod list
 
-For questions and ideas, please use [Discussions](https://github.com/TimeHorizonDev/ValheimMods/discussions) instead of opening an issue.
+For questions and ideas, use [Discussions](https://github.com/TimeHorizonDev/ValheimMods/discussions).

@@ -42,6 +42,6 @@ body:
     id: extra
     attributes:
       label: Extra context
-      description: Examples, screenshots, or how you would use it. Optional.
+      description: Examples, screenshots, or how you would use it.
     validations:
       required: false
